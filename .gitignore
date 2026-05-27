@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local datasets
+data/
+*.tar
+*.tar.gz
+*.pcap
+*.log
+
+# Generated outputs
+outputs/
+report/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Temporary Office files
+~$*.docx
+*.docx
+*.doc
+*.pdf
